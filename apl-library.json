@@ -1,20 +1,20 @@
 {
-  "name": "nr_util",
-  "package": "nr.util",
-  "version": "1.0.0",
-  "title": "مكتبة nr_util — مكتبة nr للغة APL للغة APL",
-  "description": "مكتبة nr للغة APL. كلمات عربية للغة APL تلف حزمة nr.",
-  "entry": "nr_util_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nr.util"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nr_util"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nr_util"
+ "name": "nr_util",
+ "package": "nr.util",
+ "version": "1.0.0",
+ "title": "مكتبة nr_util للغة APL",
+ "description": "مكتبة nr للغة APL. كلمات عربية للغة APL تلف حزمة nr.",
+ "entry": "nr_util_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nr.util"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nr_util"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nr_util"
 }
